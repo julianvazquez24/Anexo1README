@@ -14,3 +14,6 @@ Con *The Wall* (1979), Pink Floyd consolidó el “álbum-concepto” como formato cin
 En lo técnico, su legado incluye la adopción temprana del sonido cuadrafónico, la obsesión por el diseño acústico de recintos y el uso expresivo del estudio como instrumento. Ingenieros y productores aprendieron, a partir de sus discos, a pensar la mezcla como arquitectura: distribución espacial de elementos, ecualización como paleta de colores y dinámica como gramática emocional. Muchos estándares de la producción moderna —transiciones fluidas, foley musical, continuidad temática— se popularizaron gracias a ellos.
 
 Culturalmente, Pink Floyd probó que el rock podía ser una forma de arte total sin renunciar a la comunicación masiva. Su influencia se percibe en bandas progresivas, en el ambient y en la música electrónica de autor, pero también en la manera en que hoy se conciben los conciertos como experiencias audiovisuales. En síntesis, su importancia no es solo histórica: sigue operando como método, como ética de trabajo y como horizonte de posibilidades para cualquiera que entienda la música como un lugar donde pensar, sentir y construir mundos.
+
+---
+**Autor:** Julian
