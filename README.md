@@ -1,5 +1,5 @@
 # Pink Floyd, una banda muy interesante
-
+> Este texto fue creado solo como parte de un ejercicio para practicar el uso de Git.
 
 Pink Floyd es uno de los laboratorios sonoros más influyentes del siglo XX. Nacido en la escena psicodélica londinense de mediados de los sesenta, el grupo convirtió la curiosidad tecnológica y la búsqueda artística en un método de trabajo. Su música no se limita a canciones: propone experiencias inmersivas donde timbres, texturas y silencios funcionan como ideas que se desarrollan a lo largo de una narrativa conceptual.
 
